@@ -6,7 +6,38 @@
 #    By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/10/31 20:27:56 by fbelkass          #+#    #+#              #
-#    Updated: 2024/10/31 20:29:01 by fbelkass         ###   ########.fr        #
+#    Updated: 2024/11/01 20:11:30 by fbelkass         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
+SRC = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
+       ft_isprint.c ft_strlen.c ft_memset.c ft_bzero.c \
+       ft_memcpy.c ft_memmove.c ft_strlcpy.c ft_strlcat.c \
+       ft_calloc.c ft_strdup.c ft_toupper.c ft_tolower.c \
+       ft_strchr.c ft_strncmp.c ft_memchr.c ft_memcmp.c \
+       ft_strnstr.c ft_atoi.c ft_strrchr.c ft_substr.c \
+       ft_strjoin.c ft_strtrim.c ft_split.c ft_itoa.c \
+       ft_strmapi.c ft_striteri.c ft_putchar_fd.c \
+       ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c
+
+NAME = libft.a
+OBJ = $(SRC:%.c=%.o)
+CC = cc
+CFLAGS = -Wall -Wextra -Werror
+LIB = ar rcs
+
+all : $(NAME)
+
+$(NAME): $(OBJ)
+	$(LIB) $(NAME) $(OBJ)
+
+%.o : %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+clean :
+	rm -f $(OBJ)
+
+fclean : clean
+	rm -f $(NAME)
+       
+re : fclean all
