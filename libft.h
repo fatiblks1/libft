@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 21:02:11 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/04 14:51:32 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/04 17:56:02 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,10 +27,10 @@ struct s_list *next;
 
 
 int		ft_isalnum(int c);
-int		ft_isalpha(char c);
-int		ft_isascii(char c);
+int		ft_isalpha(int c);
+int		ft_isascii(int c);
 int		ft_isdigit(int c);
-int		ft_isprint(char c);
+int		ft_isprint(int c);
 size_t	ft_strlcpy(char *dst, const char *src, size_t size);
 size_t	ft_strlen(const char *str);
 int		strncmp(const char *first, const char *second, size_t length);

@@ -6,15 +6,15 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 09:45:12 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 18:26:23 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/04 17:55:31 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isprint(char c)
+int	ft_isprint(int c)
 {
-	if (c >= 33 && c <= 126)
+	if (c >= 32 && c <= 126)
 		return (1);
 	return (0);
 }

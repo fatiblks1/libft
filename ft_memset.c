@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 21:04:26 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 18:31:42 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/04 17:48:50 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ void	*ft_memset(void *pointer, int value, size_t count)
 		return (NULL);
 	while (i < count)
 	{
-		*((unsigned char *)pointer + i) = (unsigned char)value;
+		((unsigned char *)pointer)[i] = (unsigned char)value;
 		i++;
 	}
 	return (pointer);
