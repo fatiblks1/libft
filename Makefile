@@ -5,8 +5,8 @@
 #                                                     +:+ +:+         +:+      #
 #    By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2024/10/31 20:27:56 by fbelkass          #+#    #+#              #
-#    Updated: 2024/11/04 16:43:25 by fbelkass         ###   ########.fr        #
+#    Created: 2024/11/04 19:12:53 by fbelkass          #+#    #+#              #
+#    Updated: 2024/11/05 15:44:48 by fbelkass         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -23,14 +23,14 @@ SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
 SRCSB = ft_lstnew_bonus.c ft_lstadd_front_bonus.c \
          ft_lstsize_bonus.c ft_lstlast_bonus.c \
          ft_lstadd_back_bonus.c ft_lstdelone_bonus.c \
-         ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c \
+         ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c
 
 OBJS = ${SRCS:.c=.o}
 OBJSB = ${SRCSB:.c=.o}
 
 NAME = libft.a
 LIBC = ar rcs
-CC = gcc
+CC = cc
 RM = rm -f
 CFLAGS = -Wall -Wextra -Werror
 

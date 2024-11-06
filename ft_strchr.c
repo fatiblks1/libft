@@ -6,26 +6,20 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/24 09:53:12 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 18:32:25 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/05 13:24:35 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include "libft.h"
 
-char	*ft_strchr(const char *str, int c)
+char	*ft_strchr(const char *s, int c)
 {
-	int	i;
-
-	i = 0;
-	if (!str)
-		return (NULL);
-	while (str[i] != '\0')
+	while ((char)c != *s)
 	{
-		if (str[i] == (char)c)
-			return ((char *)str + i);
-		i++;
+		if (!*s)
+			return (NULL);
+		s++;
 	}
-	if (c == '\0')
-		return ((char *)str + i);
-	return (NULL);
+	return ((char *)s);
 }
