@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/27 18:02:17 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 18:48:57 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/06 17:42:05 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,6 +58,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 		r[i] = s1[i];
 		i++;
 	}
+
 	r[i] = '\0';
 	return (r);
 }

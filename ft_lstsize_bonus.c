@@ -6,24 +6,21 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/02 10:43:22 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/04 14:23:15 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/06 17:08:20 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
 
-int ft_lstsize(t_list *lst)
+int	ft_lstsize(t_list *lst)
 {
-    int i;
+	int	i;
 
-    i = 0;
-    
-    while(lst)
-    {
-        i++;
-        lst = lst -> next;
-    }
-    
-    return(i);
+	i = 0;
+	while (lst)
+	{
+		i++;
+		lst = lst->next;
+	}
+	return (i);
 }

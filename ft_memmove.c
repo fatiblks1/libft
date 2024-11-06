@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/23 19:57:22 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/05 17:32:07 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/06 17:08:52 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 
 	d = (unsigned char *)dst;
 	s = (unsigned char *)src;
-	
 	if (dst == src)
 		return (dst);
 	if (d < s)

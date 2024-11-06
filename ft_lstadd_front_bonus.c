@@ -6,27 +6,20 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/02 10:15:35 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/03 19:05:04 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/06 17:06:44 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
 
-
-void ft_lstadd_front(t_list **lst, t_list *new)
+void	ft_lstadd_front(t_list **lst, t_list *new)
 {
-        if(lst && new)
-        {
-            new -> next = *lst;
-            
-            *lst = new;
-        
-        }
-       
-            
+	if (lst && new)
+	{
+		new->next = *lst;
+		*lst = new;
+	}
 }
-
 
 // int main()
 // {
@@ -36,17 +29,14 @@ void ft_lstadd_front(t_list **lst, t_list *new)
 //     t_list *new = ft_lstnew("4th");
 
 //     t_list **n = &l;
-    
 
-    
 //     ft_lstadd_front(n, new);
 
-    
 //     while (l)
 //     {
 //         printf("%s\n", (char *)(l->content));
 //         l = l->next;
 //     }
 
-//     return 0;
+//     return (0);
 // }
