@@ -18,35 +18,30 @@ SRCSB = ft_lstnew_bonus.c ft_lstadd_front_bonus.c \
 OBJS = $(SRC:.c=.o)
 OBJSB = $(SRCSB:.c=.o)
 
-LIBC = ar rcs
+LIBC = ar rc
 CC = cc
 RM = rm -f
 CFLAGS = -Wall -Wextra -Werror
 
-# Default rule to build the library
 all: $(NAME)
 
-# Main target: compile and archive all objects into the library
 $(NAME): $(OBJS)
 	$(LIBC) $(NAME) $(OBJS)
 
-# Pattern rule for creating .o files from .c files
 %.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
-# Bonus rule to add bonus object files to the library
 bonus: $(OBJS) $(OBJSB)
 	$(LIBC) $(NAME) $(OBJSB)
 
-# Clean object files
 clean:
 	$(RM) $(OBJS) $(OBJSB)
 
-# Clean everything, including the library
 fclean: clean
 	$(RM) $(NAME)
 
-# Recompile everything
 re: fclean all
-#avoid conflit between filename and target
+
 .PHONY: all bonus clean fclean re
+
+

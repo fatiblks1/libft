@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 19:54:57 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/06 17:05:02 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/09 16:14:21 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,7 @@ int	ft_atoi(const char *str)
 	int		i;
 	long	result;
 	int		sign;
+	int		j;
 
 	sign = 1;
 	result = 0;
@@ -41,12 +42,19 @@ int	ft_atoi(const char *str)
 			sign = -1;
 		i++;
 	}
-	while (ft_isdigit(str[i]))
+	while (str[i] >= '0' && str[i] <= '9')
 	{
-		result = result * 10 + (str[i] - 48);
-		if (result > INT_MAX && result * sign < INT_MIN)
+		j = result;
+		result = result * 10 + (str[i] - '0');
+		if (j > result)
 			return (ft_return(sign));
 		i++;
 	}
 	return (result * sign);
 }
+
+// int main()
+// {
+// 	printf("%d\n",ft_atoi("-2147483647777777777777777777777777"));
+// 	printf("%d\n",atoi("-2147483647777777777777777777777777"));
+// }

@@ -6,15 +6,15 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/29 17:37:45 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 20:24:12 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/09 16:20:35 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static long int	countlen(int n)
+static int	countlen(int n)
 {
-	long int	len;
+	int	len;
 
 	len = 0;
 	if (n <= 0)
@@ -41,7 +41,7 @@ char	*ft_itoa(int n)
 {
 	int				sign;
 	unsigned int	nb;
-	long int		l;
+	int				l;
 	char			*s;
 
 	sign = 1;
