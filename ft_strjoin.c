@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/27 13:51:50 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/06 17:31:59 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/12 16:38:54 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,8 +39,3 @@ char	*ft_strjoin(const char *s1, const char *s2)
 	r[i] = '\0';
 	return (r);
 }
-
-// if (!s2)
-// 	return ((char *)s1);
-// else if (!s1)
-// 	return ((char *)s2);

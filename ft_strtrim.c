@@ -6,13 +6,13 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/27 18:02:17 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/07 14:44:39 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/12 17:42:05 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	check(char c, char const *set)
+static int	check(char c, char const *set)
 {
 	int	i;
 
@@ -26,7 +26,7 @@ int	check(char c, char const *set)
 	return (0);
 }
 
-char	*allo(size_t size, char *s1)
+static char	*allo(size_t size, char *s1)
 {
 	char	*r;
 	size_t	i;
@@ -52,7 +52,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	char	*r;
 
 	i = 0;
-	if (!s1)
+	if (!s1 || !set)
 		return (NULL);
 	while (s1[i])
 	{

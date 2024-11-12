@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
+/*   ft_lstadd_back_bonus.c                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/03 19:25:01 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/06 17:06:27 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/11 20:26:34 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,22 +35,3 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 		}
 	}
 }
-
-// int main()
-// {
-//     t_list *n;
-//     t_list *r;
-
-//     n = ft_lstnew("1");
-
-//     r  = ft_lstnew("2");
-
-//     ft_lstadd_back(&n,r);
-
-//     while(n)
-//     {
-//         printf("%s\n",n->content);
-//         n = n->next;
-//     }
-
-// }

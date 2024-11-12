@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/29 17:06:28 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/06 17:09:10 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/12 18:43:25 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,15 +66,11 @@ static char	**copy(char const *s, char c, char **r)
 char	**ft_split(char const *s, char c)
 {
 	char	**r;
-	char	**res;
 
 	if (!s)
 		return (NULL);
 	r = (char **)malloc((count(s, c) + 1) * sizeof(char *));
 	if (!r)
 		return (NULL);
-	res = copy(s, c, r);
-	if (!res)
-		return (NULL);
-	return (res);
+	return (copy(s, c, r));
 }

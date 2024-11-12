@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/29 17:37:45 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/09 16:20:35 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/12 17:04:23 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ static int	countlen(int n)
 	return (len);
 }
 
-static char	*convertochar(unsigned int n, long int len, char *s)
+static char	*convertochar(unsigned int n, int len, char *s)
 {
 	while (n > 0)
 	{

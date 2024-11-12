@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 19:54:25 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/09 21:41:36 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/12 16:47:50 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 	size_t	j;
-	
 
 	i = 0;
 	while (src[i] != '\0')
@@ -33,9 +32,3 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	}
 	return (i);
 }
-
-
-
-
-
- 

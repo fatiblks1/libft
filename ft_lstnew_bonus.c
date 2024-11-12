@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstnew.c                                        :+:      :+:    :+:   */
+/*   ft_lstnew_bonus.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/02 09:42:32 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/06 17:08:01 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/11 17:06:18 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,15 +23,3 @@ t_list	*ft_lstnew(void *content)
 	r->next = NULL;
 	return (r);
 }
-
-// int main()
-// {
-//     int value = 42;
-//     t_list *node = ft_lstnew(&value);
-
-//     if (node)
-//         printf("Node content: %d\n", *(int *)(node->content));
-
-//     free(node);
-//     return (0);
-// }
