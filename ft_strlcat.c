@@ -6,11 +6,10 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/31 18:34:11 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:37:19 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/14 14:23:24 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
 #include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)

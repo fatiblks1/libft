@@ -6,13 +6,14 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 21:02:11 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:48:36 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/14 16:16:11 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
+# include <limits.h>
 # include <stdlib.h>
 # include <unistd.h>
 
