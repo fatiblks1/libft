@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 21:04:26 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/12 16:38:27 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/14 12:46:25 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	*ft_memset(void *pointer, int value, size_t count)
 	i = 0;
 	while (i < count)
 	{
-		((unsigned char *)pointer)[i] = (unsigned char)value;
+		((char *)pointer)[i] = (char)value;
 		i++;
 	}
 	return (pointer);

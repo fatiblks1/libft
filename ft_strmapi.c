@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strmapi.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/29 20:33:25 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/12 17:51:33 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/14 12:02:30 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	char	*r;
 
 	i = 0;
-	if (!s)
+	if (!s || !f)
 		return (NULL);
 	l = ft_strlen(s);
 	r = (char *)malloc((l + 1) * sizeof(char));

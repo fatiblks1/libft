@@ -31,7 +31,7 @@ $(NAME): $(OBJS)
 %.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
-bonus: $(OBJS) $(OBJSB)
+bonus: $(OBJSB)
 	$(LIBC) $(NAME) $(OBJSB)
 
 clean:
@@ -42,4 +42,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all bonus clean fclean re
+.PHONY: clean 

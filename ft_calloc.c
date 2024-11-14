@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_calloc.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/26 18:22:31 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/10/31 20:18:19 by fbelkass         ###   ########.fr       */
+/*   Created: 2024/11/13 13:48:42 by fbelkass          #+#    #+#             */
+/*   Updated: 2024/11/14 12:45:37 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,11 @@
 void	*ft_calloc(size_t count, size_t size)
 {
 	char	*s;
+	size_t	total;
 
+	total = count * size;
+	if (size && count != total / size)
+		return (NULL);
 	s = (char *)malloc(size * count);
 	if (!s)
 	{
