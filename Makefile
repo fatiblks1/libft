@@ -26,13 +26,13 @@ CFLAGS = -Wall -Wextra -Werror
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	$(LIBC) $(NAME) $(OBJS)
 
 %.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
+	$(LIBC) $(NAME) $@
 
 bonus: $(OBJSB)
-	$(LIBC) $(NAME) $(OBJSB)
+	 
 
 clean:
 	$(RM) $(OBJS) $(OBJSB)
@@ -42,4 +42,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: clean 
+.PHONY: clean

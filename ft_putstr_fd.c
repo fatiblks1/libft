@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/31 16:01:42 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:21:36 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/16 15:08:12 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_putstr_fd(char *s, int fd)
 {
 	size_t	i;
 
-	if (!s && fd < 0)
+	if (!s || fd < 0)
 		return ;
 	i = 0;
 	while (s[i])

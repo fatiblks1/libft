@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/31 16:15:41 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:47:17 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/16 17:23:14 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,8 @@ void	ft_putnbr_fd(int n, int fd)
 	else if (n > 9)
 	{
 		ft_putnbr_fd(n / 10, fd);
-		ft_putnbr_fd(n % 10, fd);
+		c = n % 10 + 48;
+		write(fd, &c, 1);
 	}
 	else
 	{

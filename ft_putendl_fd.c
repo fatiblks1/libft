@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/31 16:12:28 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:47:05 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/16 15:08:05 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_putendl_fd(char *s, int fd)
 {
 	size_t	i;
 
-	if (!s && fd < 0)
+	if (!s || fd < 0)
 		return ;
 	i = 0;
 	while (s[i])

@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/24 16:03:54 by fbelkass          #+#    #+#             */
-/*   Updated: 2024/11/14 12:48:25 by fbelkass         ###   ########.fr       */
+/*   Updated: 2024/11/16 20:13:08 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 	size_t	i;
 	size_t	j;
 
-	if (!haystack)
+	if (!haystack && needle && !len)
 		return (NULL);
 	if (!*needle)
 		return ((char *)haystack);
